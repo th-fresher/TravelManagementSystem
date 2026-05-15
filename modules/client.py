@@ -20,7 +20,7 @@ def delete_client(records, client_id):
             records.remove(client)
             return True
 
-        return False
+    return False
 
 def update_client(records, client_id, new_name):
 
